@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  body{margin:0;background:#f4f7fa;}
+  *{box-sizing:border-box;}
+  .ad-input::placeholder{color:#9fb0bf;}
+  .ad-input:focus{outline:none;border-color:#2bb8d6 !important;box-shadow:0 0 0 3px rgba(43,184,214,0.15);}
+</style>
+</helmet>
+<div data-screen-label="Contact" style="font-family:'Inter',sans-serif;background:#f4f7fa;color:#1d2d3e;">
+  <dc-import name="Header" active="contact" hint-size="100%,84px"></dc-import>
+
+  <section style="position:relative;background:#0a2540;overflow:hidden;min-height:380px;">
+    <img src="images/hero-contact.png" alt="Tehnician ADERACOM verificând instalația de gaze cu un aparat de măsură" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;">
+    <div style="position:absolute;inset:0;background:linear-gradient(90deg,#0a2540 0%,#0a2540 28%,rgba(10,37,64,0.7) 50%,rgba(10,37,64,0.1) 100%);"></div>
+    <div style="position:relative;z-index:2;max-width:1240px;margin:0 auto;padding:72px 28px;">
+      <div style="max-width:520px;">
+        <h1 style="font-family:'Barlow',sans-serif;font-weight:800;font-size:50px;line-height:1.05;color:#ffffff;margin:0 0 18px;letter-spacing:-0.5px;">Contact</h1>
+        <p style="font-size:18px;line-height:1.5;color:#dbe9f4;margin:0 0 22px;font-weight:500;">Suntem aici pentru programări, verificări și oferte.</p>
+        <p style="font-size:15px;line-height:1.7;color:#aecae0;margin:0;border-left:3px solid #2bb8d6;padding-left:18px;">Echipa ADERACOM vă stă la dispoziție pentru orice întrebare legată de instalațiile de gaze naturale.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1240px;margin:0 auto;padding:60px 28px 26px;">
+    <div style="display:grid;grid-template-columns:1.05fr 0.95fr;gap:30px;align-items:start;" class="ad-two-col">
+      <div style="background:#ffffff;border-radius:18px;padding:38px 36px;box-shadow:0 12px 36px rgba(10,37,64,0.08);border:1px solid #eef2f6;">
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:6px;">
+          <span style="width:42px;height:42px;border-radius:11px;background:#1488b4;display:flex;align-items:center;justify-content:center;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6"></path><path d="M12 18v-6M9 15h6"></path></svg></span>
+          <h2 style="font-family:'Barlow',sans-serif;font-weight:800;font-size:23px;color:#0a2540;margin:0;">Trimite-ne o solicitare</h2>
+        </div>
+        <p style="font-size:14.5px;color:#5b6e80;margin:0 0 26px;padding-left:56px;">Completează formularul și revenim la tine în cel mai scurt timp.</p>
+
+        <sc-if value="{{ submitted }}" hint-placeholder-val="{{ false }}">
+          <div style="background:#e9f8ef;border:1px solid #aee3c4;border-radius:12px;padding:26px;text-align:center;">
+            <div style="width:54px;height:54px;border-radius:50%;background:#1f9d57;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"></path></svg></div>
+            <p style="font-family:'Barlow',sans-serif;font-weight:700;font-size:18px;color:#157a42;margin:0 0 6px;">Solicitarea ta a fost trimisă cu succes.</p>
+            <p style="font-size:14px;color:#3f7a57;margin:0 0 18px;">Te vom contacta în cel mai scurt timp.</p>
+            <button onClick="{{ reset }}" style="background:#1f9d57;color:#fff;border:none;font-weight:600;font-size:14px;padding:11px 22px;border-radius:8px;cursor:pointer;">Trimite o nouă solicitare</button>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ notSubmitted }}" hint-placeholder-val="{{ true }}">
+          <div>
+            <sc-if value="{{ hasError }}" hint-placeholder-val="{{ false }}">
+              <div style="background:#fdecec;border:1px solid #f3b6b6;border-radius:10px;padding:13px 16px;margin-bottom:20px;display:flex;align-items:center;gap:10px;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#d23b3b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v4M12 16h.01"></path></svg>
+                <span style="font-size:13.5px;color:#c23030;font-weight:500;">Te rugăm să completezi toate câmpurile obligatorii (nume, telefon, email).</span>
+              </div>
+            </sc-if>
+
+            <div style="display:grid;grid-template-columns:1fr;gap:18px;">
+              <div style="display:grid;grid-template-columns:120px 1fr;align-items:center;gap:14px;" class="ad-field">
+                <label for="ad-nume" style="display:flex;align-items:center;gap:9px;font-size:14.5px;font-weight:600;color:#33485c;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1488b4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M6 21v-1a6 6 0 0 1 12 0v1"></path></svg>Nume</label>
+                <input id="ad-nume" class="ad-input" type="text" placeholder="Numele complet" value="{{ nume }}" onInput="{{ onNume }}" style="width:100%;padding:13px 15px;border:1.5px solid #dde5ec;border-radius:9px;font-size:14.5px;font-family:'Inter',sans-serif;color:#1d2d3e;background:#fbfcfe;transition:border-color .15s,box-shadow .15s;">
+              </div>
+              <div style="display:grid;grid-template-columns:120px 1fr;align-items:center;gap:14px;" class="ad-field">
+                <label for="ad-tel" style="display:flex;align-items:center;gap:9px;font-size:14.5px;font-weight:600;color:#33485c;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1488b4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"></path></svg>Telefon</label>
+                <input id="ad-tel" class="ad-input" type="tel" placeholder="07xx xxx xxx" value="{{ telefon }}" onInput="{{ onTelefon }}" style="width:100%;padding:13px 15px;border:1.5px solid #dde5ec;border-radius:9px;font-size:14.5px;font-family:'Inter',sans-serif;color:#1d2d3e;background:#fbfcfe;transition:border-color .15s,box-shadow .15s;">
+              </div>
+              <div style="display:grid;grid-template-columns:120px 1fr;align-items:center;gap:14px;" class="ad-field">
+                <label for="ad-email" style="display:flex;align-items:center;gap:9px;font-size:14.5px;font-weight:600;color:#33485c;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1488b4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 5L2 7"></path></svg>Email</label>
+                <input id="ad-email" class="ad-input" type="email" placeholder="adresa@email.ro" value="{{ email }}" onInput="{{ onEmail }}" style="width:100%;padding:13px 15px;border:1.5px solid #dde5ec;border-radius:9px;font-size:14.5px;font-family:'Inter',sans-serif;color:#1d2d3e;background:#fbfcfe;transition:border-color .15s,box-shadow .15s;">
+              </div>
+              <div style="display:grid;grid-template-columns:120px 1fr;align-items:center;gap:14px;" class="ad-field">
+                <label for="ad-serv" style="display:flex;align-items:center;gap:9px;font-size:14.5px;font-weight:600;color:#33485c;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1488b4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>Tip serviciu</label>
+                <select id="ad-serv" class="ad-input" value="{{ serviciu }}" onChange="{{ onServiciu }}" style="width:100%;padding:13px 15px;border:1.5px solid #dde5ec;border-radius:9px;font-size:14.5px;font-family:'Inter',sans-serif;color:#1d2d3e;background:#fbfcfe;cursor:pointer;transition:border-color .15s,box-shadow .15s;">
+                  <option value="">Selectează tipul de serviciu</option>
+                  <option value="Montaj instalații gaze">Montaj instalații gaze</option>
+                  <option value="PIF">PIF</option>
+                  <option value="Service centrale și cazane">Service centrale și cazane</option>
+                  <option value="Proiectare">Proiectare</option>
+                  <option value="Verificări / Revizii">Verificări / Revizii</option>
+                  <option value="Execuție instalații gaze naturale">Execuție instalații gaze naturale</option>
+                </select>
+              </div>
+              <div style="display:grid;grid-template-columns:120px 1fr;align-items:start;gap:14px;" class="ad-field">
+                <label for="ad-mesaj" style="display:flex;align-items:center;gap:9px;font-size:14.5px;font-weight:600;color:#33485c;padding-top:13px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1488b4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>Mesaj</label>
+                <textarea id="ad-mesaj" class="ad-input" rows="4" placeholder="Descrie pe scurt solicitarea ta..." value="{{ mesaj }}" onInput="{{ onMesaj }}" style="width:100%;padding:13px 15px;border:1.5px solid #dde5ec;border-radius:9px;font-size:14.5px;font-family:'Inter',sans-serif;color:#1d2d3e;background:#fbfcfe;resize:vertical;transition:border-color .15s,box-shadow .15s;"></textarea>
+              </div>
+            </div>
+            <button onClick="{{ submit }}" style="width:100%;margin-top:24px;background:linear-gradient(180deg,#1c9cc0,#1488b4);color:#ffffff;border:none;font-weight:700;font-size:16px;padding:16px;border-radius:10px;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 8px 22px rgba(20,136,180,0.3);transition:transform .18s;" style-hover="transform:translateY(-2px);">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"></path><path d="M22 2 11 13"></path></svg>
+              Trimite solicitarea</button>
+            <p style="display:flex;align-items:center;justify-content:center;gap:7px;font-size:12.5px;color:#8194a4;margin:16px 0 0;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8194a4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>Datele tale sunt în siguranță și nu vor fi partajate.</p>
+          </div>
+        </sc-if>
+      </div>
+
+      <div style="background:#ffffff;border-radius:18px;padding:34px 32px;box-shadow:0 12px 36px rgba(10,37,64,0.08);border:1px solid #eef2f6;">
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:24px;">
+          <span style="width:42px;height:42px;border-radius:11px;background:#1488b4;display:flex;align-items:center;justify-content:center;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4M12 8h.01"></path></svg></span>
+          <h2 style="font-family:'Barlow',sans-serif;font-weight:800;font-size:23px;color:#0a2540;margin:0;">Informații de contact</h2>
+        </div>
+        <a href="tel:0723123456" style="display:flex;gap:16px;align-items:flex-start;padding:16px;border:1px solid #eef2f6;border-radius:12px;margin-bottom:14px;text-decoration:none;transition:background .15s;" style-hover="background:#f6fbfd;">
+          <span style="width:40px;height:40px;border-radius:10px;background:#eef8fb;display:flex;align-items:center;justify-content:center;flex-shrink:0;"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#1488b4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"></path></svg></span>
+          <span><span style="display:block;font-size:12.5px;color:#8194a4;margin-bottom:3px;">Telefon</span><span style="display:block;font-family:'Barlow',sans-serif;font-weight:700;font-size:17px;color:#0a2540;">0723 123 456</span><span style="display:block;font-size:12.5px;color:#8194a4;margin-top:2px;">Luni – Vineri: 08:00 – 17:00</span></span>
+        </a>
+        <a href="mailto:contact@aderacom.ro" style="display:flex;gap:16px;align-items:flex-start;padding:16px;border:1px solid #eef2f6;border-radius:12px;margin-bottom:14px;text-decoration:none;transition:background .15s;" style-hover="background:#f6fbfd;">
+          <span style="width:40px;height:40px;border-radius:10px;background:#eef8fb;display:flex;align-items:center;justify-content:center;flex-shrink:0;"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#1488b4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 5L2 7"></path></svg></span>
+          <span><span style="display:block;font-size:12.5px;color:#8194a4;margin-bottom:3px;">Email</span><span style="display:block;font-family:'Barlow',sans-serif;font-weight:700;font-size:17px;color:#0a2540;">contact@aderacom.ro</span><span style="display:block;font-size:12.5px;color:#8194a4;margin-top:2px;">Răspundem în max. 24h</span></span>
+        </a>
+        <div style="display:flex;gap:16px;align-items:flex-start;padding:16px;border:1px solid #eef2f6;border-radius:12px;margin-bottom:14px;">
+          <span style="width:40px;height:40px;border-radius:10px;background:#eef8fb;display:flex;align-items:center;justify-content:center;flex-shrink:0;"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#1488b4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg></span>
+          <span><span style="display:block;font-size:12.5px;color:#8194a4;margin-bottom:3px;">Program de lucru</span><span style="display:block;font-family:'Barlow',sans-serif;font-weight:700;font-size:16px;color:#0a2540;">Luni – Vineri: 08:00 – 17:00</span><span style="display:block;font-size:12.5px;color:#8194a4;margin-top:2px;">Sâmbătă – Duminică: Închis</span></span>
+        </div>
+        <div style="display:flex;gap:16px;align-items:flex-start;padding:16px;border:1px solid #eef2f6;border-radius:12px;margin-bottom:14px;">
+          <span style="width:40px;height:40px;border-radius:10px;background:#eef8fb;display:flex;align-items:center;justify-content:center;flex-shrink:0;"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#1488b4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>
+          <span><span style="display:block;font-size:12.5px;color:#8194a4;margin-bottom:3px;">Localizare</span><span style="display:block;font-family:'Barlow',sans-serif;font-weight:700;font-size:16px;color:#0a2540;">București, România</span><span style="display:block;font-size:12.5px;color:#8194a4;margin-top:2px;">Intervenim în București și Ilfov</span></span>
+        </div>
+        <div style="display:flex;gap:16px;align-items:flex-start;padding:16px;background:#f3f9fd;border:1px solid #d5e9f4;border-radius:12px;">
+          <span style="width:40px;height:40px;border-radius:10px;background:#1488b4;display:flex;align-items:center;justify-content:center;flex-shrink:0;"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path><path d="m9 12 2 2 4-4"></path></svg></span>
+          <span><span style="display:block;font-family:'Barlow',sans-serif;font-weight:700;font-size:16px;color:#0a2540;margin-bottom:3px;">Suntem autorizați ISCIR și ANRE</span><span style="display:block;font-size:13px;color:#5b6e80;line-height:1.5;">Lucrăm respectând normele în vigoare pentru siguranța ta și a locuinței.</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1240px;margin:0 auto;padding:30px 28px 26px;">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:30px;" class="ad-two-col">
+      <div style="background:#ffffff;border-radius:18px;padding:34px 32px;box-shadow:0 12px 36px rgba(10,37,64,0.08);border:1px solid #eef2f6;">
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:8px;">
+          <span style="width:42px;height:42px;border-radius:11px;background:#1488b4;display:flex;align-items:center;justify-content:center;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"></rect><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path></svg></span>
+          <h2 style="font-family:'Barlow',sans-serif;font-weight:800;font-size:21px;color:#0a2540;margin:0;">Solicită verificare / revizie</h2>
+        </div>
+        <p style="font-size:14px;color:#5b6e80;margin:0 0 22px;padding-left:56px;">Pentru programarea unei verificări sau revizii, te rugăm să ai la îndemână:</p>
+        <div style="display:flex;align-items:center;gap:14px;padding:14px 16px;border:1px solid #eef2f6;border-radius:11px;margin-bottom:12px;"><span style="width:30px;height:30px;border-radius:50%;background:#1488b4;color:#fff;font-family:'Barlow',sans-serif;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">1</span><span style="font-size:14px;color:#3a4d60;line-height:1.5;">Notificarea primită de la ENGIE cu data scadentă nedepășită</span></div>
+        <div style="display:flex;align-items:center;gap:14px;padding:14px 16px;border:1px solid #eef2f6;border-radius:11px;margin-bottom:12px;"><span style="width:30px;height:30px;border-radius:50%;background:#1488b4;color:#fff;font-family:'Barlow',sans-serif;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">2</span><span style="font-size:14px;color:#3a4d60;line-height:1.5;">Copie act de identitate pentru titularul contractului</span></div>
+        <div style="display:flex;align-items:center;gap:14px;padding:14px 16px;border:1px solid #eef2f6;border-radius:11px;margin-bottom:18px;"><span style="width:30px;height:30px;border-radius:50%;background:#1488b4;color:#fff;font-family:'Barlow',sans-serif;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0;">3</span><span style="font-size:14px;color:#3a4d60;line-height:1.5;">Proiectul / dosarul preliminar al instalației de utilizare gaze naturale</span></div>
+        <p style="font-size:13px;color:#8194a4;margin:0;font-style:italic;">Documentele pot fi încărcate ulterior sau prezentate la momentul programării.</p>
+      </div>
+      <div style="background:#ffffff;border-radius:18px;padding:34px 32px;box-shadow:0 12px 36px rgba(10,37,64,0.08);border:1px solid #eef2f6;">
+        <div style="display:flex;align-items:center;gap:14px;margin-bottom:8px;">
+          <span style="width:42px;height:42px;border-radius:11px;background:#1488b4;display:flex;align-items:center;justify-content:center;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>
+          <h2 style="font-family:'Barlow',sans-serif;font-weight:800;font-size:21px;color:#0a2540;margin:0;">Zona noastră de intervenție</h2>
+        </div>
+        <p style="font-size:14px;color:#5b6e80;margin:0 0 20px;padding-left:56px;">Intervenim rapid și eficient în:</p>
+        <div style="display:grid;grid-template-columns:1.3fr 1fr;gap:20px;align-items:center;" class="ad-map-grid">
+          <div style="position:relative;height:200px;background:radial-gradient(circle at 50% 50%,#eef7fb,#f6fafc);border-radius:14px;border:1px solid #e3eef4;overflow:hidden;">
+            <span style="position:absolute;left:50%;top:50%;width:120px;height:120px;margin:-60px 0 0 -60px;border-radius:50%;border:1.5px dashed #b9d9e8;"></span>
+            <span style="position:absolute;left:50%;top:50%;width:74px;height:74px;margin:-37px 0 0 -37px;border-radius:50%;background:rgba(43,184,214,0.18);border:1.5px solid #7fc6de;"></span>
+            <span style="position:absolute;left:50%;top:50%;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:#1488b4;"></span>
+            <span style="position:absolute;left:50%;top:50%;transform:translate(-50%,14px);font-family:'Barlow',sans-serif;font-weight:700;font-size:13px;color:#0a2540;">București</span>
+            <span style="position:absolute;left:60%;top:16%;font-size:10.5px;color:#6b8294;">Otopeni</span>
+            <span style="position:absolute;left:64%;top:36%;font-size:10.5px;color:#6b8294;">Voluntari</span>
+            <span style="position:absolute;left:74%;top:55%;font-size:10.5px;color:#6b8294;">Pantelimon</span>
+            <span style="position:absolute;left:58%;top:82%;font-size:10.5px;color:#6b8294;">Popești-Leordeni</span>
+            <span style="position:absolute;left:8%;top:72%;font-size:10.5px;color:#6b8294;">Bragadiru</span>
+          </div>
+          <div>
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1f9d57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg><span style="font-size:14.5px;font-weight:600;color:#0a2540;">București</span></div>
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1f9d57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg><span style="font-size:14.5px;font-weight:600;color:#0a2540;">Ilfov</span></div>
+            <div style="display:flex;align-items:center;gap:10px;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1f9d57" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg><span style="font-size:14.5px;font-weight:600;color:#0a2540;">Localități limitrofe</span></div>
+          </div>
+        </div>
+        <p style="font-size:13px;color:#8194a4;margin:18px 0 0;">Pentru alte zone, contactați-ne și vom găsi soluția potrivită.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1240px;margin:0 auto;padding:30px 28px 70px;">
+    <div style="background:linear-gradient(120deg,#0a2540,#11486c);border-radius:18px;padding:38px 44px;display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap;box-shadow:0 16px 40px rgba(10,37,64,0.18);">
+      <div style="display:flex;align-items:center;gap:22px;">
+        <svg width="44" height="54" viewBox="0 0 32 40" fill="none" style="flex-shrink:0;"><path d="M16 2 C16 2 4 14 4 25 a12 12 0 0 0 24 0 C28 14 16 2 16 2 Z" fill="#2bb8d6"></path><path d="M16 15 C16 15 11 21 11 26.5 a5 5 0 0 0 10 0 C21 21.5 16 15 16 15 Z" fill="#f5a623"></path></svg>
+        <div><h2 style="font-family:'Barlow',sans-serif;font-weight:800;font-size:24px;color:#ffffff;margin:0 0 5px;">Ai nevoie de o ofertă personalizată?</h2><p style="font-size:14.5px;color:#aecae0;margin:0;">Contactează-ne acum și primești o evaluare gratuită.</p></div>
+      </div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;">
+        <a href="tel:0723123456" style="display:inline-flex;align-items:center;gap:10px;background:#2bb8d6;color:#062436;font-weight:700;font-size:15.5px;padding:15px 26px;border-radius:9px;text-decoration:none;transition:transform .18s;" style-hover="transform:translateY(-2px);"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92Z"></path></svg>Sună acum: 0723 123 456</a>
+        <a href="mailto:contact@aderacom.ro" style="display:inline-flex;align-items:center;gap:10px;background:transparent;color:#ffffff;font-weight:700;font-size:15.5px;padding:15px 26px;border-radius:9px;text-decoration:none;border:1.5px solid rgba(255,255,255,0.4);transition:background .18s;" style-hover="background:rgba(255,255,255,0.08);"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 5L2 7"></path></svg>Trimite email</a>
+      </div>
+    </div>
+  </section>
+
+  <dc-import name="Footer" active="none" hint-size="100%,340px"></dc-import>
+</div>
+<style>
+@media (max-width: 960px){
+  .ad-two-col{grid-template-columns:1fr !important;}
+}
+@media (max-width: 600px){
+  .ad-field{grid-template-columns:1fr !important;gap:8px !important;}
+  .ad-map-grid{grid-template-columns:1fr !important;}
+}
+</style>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { nume:"", telefon:"", email:"", serviciu:"", mesaj:"", error:false, submitted:false };
+  renderVals() {
+    return {
+      nume: this.state.nume, telefon: this.state.telefon, email: this.state.email,
+      serviciu: this.state.serviciu, mesaj: this.state.mesaj,
+      hasError: this.state.error,
+      submitted: this.state.submitted,
+      notSubmitted: !this.state.submitted,
+      onNume: (e) => this.setState({ nume: e.target.value }),
+      onTelefon: (e) => this.setState({ telefon: e.target.value }),
+      onEmail: (e) => this.setState({ email: e.target.value }),
+      onServiciu: (e) => this.setState({ serviciu: e.target.value }),
+      onMesaj: (e) => this.setState({ mesaj: e.target.value }),
+      submit: () => {
+        const okEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(this.state.email.trim());
+        if (!this.state.nume.trim() || !this.state.telefon.trim() || !okEmail) {
+          this.setState({ error: true });
+          return;
+        }
+        // Simulated submission (no backend)
+        this.setState({ error: false, submitted: true });
+      },
+      reset: () => this.setState({ nume:"", telefon:"", email:"", serviciu:"", mesaj:"", error:false, submitted:false }),
+    };
+  }
+}
+</script>
+</body>
+</html>

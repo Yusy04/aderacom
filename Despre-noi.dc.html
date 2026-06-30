@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  body{margin:0;background:#f4f7fa;}
+  *{box-sizing:border-box;}
+</style>
+</helmet>
+<div data-screen-label="Despre noi" style="font-family:'Inter',sans-serif;background:#f4f7fa;color:#1d2d3e;">
+  <dc-import name="Header" active="despre" hint-size="100%,84px"></dc-import>
+
+  <section style="position:relative;background:#0a2540;overflow:hidden;">
+    <div style="max-width:1240px;margin:0 auto;display:grid;grid-template-columns:1.05fr 0.95fr;align-items:stretch;" class="ad-hero-grid">
+      <div style="padding:74px 40px 74px 28px;position:relative;z-index:2;">
+        <p style="color:#5fd2ee;font-weight:700;letter-spacing:2px;font-size:13px;text-transform:uppercase;margin:0 0 14px;">Despre companie</p>
+        <h1 style="font-family:'Barlow',sans-serif;font-weight:800;font-size:46px;line-height:1.1;color:#ffffff;margin:0 0 22px;letter-spacing:-0.5px;">Despre Aderacom</h1>
+        <p style="font-size:18px;line-height:1.6;color:#cfe1f0;max-width:540px;margin:0 0 30px;font-weight:500;">Soluții sigure. Conformitate garantată. Pentru instalații de gaze naturale.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:14px;">
+          <a href="Contact.dc.html" style="display:inline-flex;align-items:center;gap:10px;background:#2bb8d6;color:#062436;font-weight:700;font-size:15.5px;padding:15px 28px;border-radius:9px;text-decoration:none;box-shadow:0 8px 22px rgba(43,184,214,0.32);transition:transform .18s;" style-hover="transform:translateY(-2px);">Solicită ofertă</a>
+          <a href="Contact.dc.html" style="display:inline-flex;align-items:center;gap:10px;background:transparent;color:#ffffff;font-weight:700;font-size:15.5px;padding:15px 28px;border-radius:9px;text-decoration:none;border:1.5px solid rgba(255,255,255,0.35);transition:background .18s;" style-hover="background:rgba(255,255,255,0.08);">Programează o consultație</a>
+        </div>
+      </div>
+      <div style="position:relative;min-height:420px;">
+        <img src="images/hero-despre.png" alt="Echipă de tehnicieni autorizați ADERACOM lângă o centrală termică pe gaz" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;">
+        <div style="position:absolute;inset:0;background:linear-gradient(90deg,#0a2540 0%,rgba(10,37,64,0.5) 24%,rgba(10,37,64,0) 55%);pointer-events:none;"></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1240px;margin:0 auto;padding:66px 28px 30px;">
+    <div style="display:grid;grid-template-columns:0.9fr 1.1fr;gap:48px;align-items:center;" class="ad-two-col">
+      <img src="images/cine-suntem.png" alt="Detaliu instalație de gaze naturale: țevi, robineți, regulator de presiune și manometre" style="width:100%;height:380px;border-radius:18px;overflow:hidden;box-shadow:0 14px 38px rgba(10,37,64,0.12);object-fit:cover;object-position:center;border-radius:18px;">
+      <div>
+        <p style="color:#2bb8d6;font-weight:700;letter-spacing:2px;font-size:13px;text-transform:uppercase;margin:0 0 10px;">Cine suntem</p>
+        <h2 style="font-family:'Barlow',sans-serif;font-weight:800;font-size:32px;color:#0a2540;margin:0 0 20px;line-height:1.2;">Experiență și siguranță în instalații de gaze naturale</h2>
+        <p style="font-size:16px;line-height:1.8;color:#4a5e72;margin:0;">ADERACOM SRL este o companie românească specializată în proiectarea, execuția, verificarea, revizia, montajul și service-ul instalațiilor de gaze naturale pentru clienți rezidențiali, comerciali și industriali. Suntem autorizați ISCIR și ANRE și respectăm cu strictețe legislația în vigoare, oferind soluții sigure, eficiente și durabile.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1240px;margin:0 auto;padding:36px 28px;">
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:22px;" class="ad-stat-grid">
+      <div style="background:#ffffff;border-radius:14px;padding:28px 24px;text-align:center;box-shadow:0 8px 24px rgba(10,37,64,0.06);border:1px solid #eef2f6;border-top:3px solid #1466a0;">
+        <div style="width:54px;height:54px;border-radius:50%;background:#eef4fa;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1466a0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path><path d="m9 12 2 2 4-4"></path></svg></div>
+        <h3 style="font-family:'Barlow',sans-serif;font-weight:800;font-size:17px;color:#0a2540;margin:0 0 6px;">Autorizat I.S.C.I.R.</h3>
+        <p style="font-size:13.5px;color:#6b7d8f;margin:0;line-height:1.5;">Montaj, PIF și service autorizat.</p>
+      </div>
+      <div style="background:#ffffff;border-radius:14px;padding:28px 24px;text-align:center;box-shadow:0 8px 24px rgba(10,37,64,0.06);border:1px solid #eef2f6;border-top:3px solid #e2920f;">
+        <div style="width:54px;height:54px;border-radius:50%;background:#fdf4e6;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c47a05" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6"></path></svg></div>
+        <h3 style="font-family:'Barlow',sans-serif;font-weight:800;font-size:17px;color:#0a2540;margin:0 0 6px;">Autorizat A.N.R.E.</h3>
+        <p style="font-size:13.5px;color:#6b7d8f;margin:0;line-height:1.5;">Proiectare și execuție autorizată.</p>
+      </div>
+      <div style="background:#ffffff;border-radius:14px;padding:28px 24px;text-align:center;box-shadow:0 8px 24px rgba(10,37,64,0.06);border:1px solid #eef2f6;border-top:3px solid #2bb8d6;">
+        <div style="width:54px;height:54px;border-radius:50%;background:#eef8fb;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1488b4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"></rect><path d="M12 11c-1.5 1.5-1.5 3 0 4.5 1.5-1.5 1.5-3 0-4.5Z"></path></svg></div>
+        <h3 style="font-family:'Barlow',sans-serif;font-weight:800;font-size:17px;color:#0a2540;margin:0 0 6px;">Până la 400 kW</h3>
+        <p style="font-size:13.5px;color:#6b7d8f;margin:0;line-height:1.5;">Centrale și cazane termice.</p>
+      </div>
+      <div style="background:#ffffff;border-radius:14px;padding:28px 24px;text-align:center;box-shadow:0 8px 24px rgba(10,37,64,0.06);border:1px solid #eef2f6;border-top:3px solid #1466a0;">
+        <div style="width:54px;height:54px;border-radius:50%;background:#eef4fa;display:flex;align-items:center;justify-content:center;margin:0 auto 16px;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1466a0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 11 3 3L22 4"></path><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg></div>
+        <h3 style="font-family:'Barlow',sans-serif;font-weight:800;font-size:17px;color:#0a2540;margin:0 0 6px;">Respectarea normelor</h3>
+        <p style="font-size:13.5px;color:#6b7d8f;margin:0;line-height:1.5;">Conform legislației în vigoare.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1240px;margin:0 auto;padding:46px 28px 30px;">
+    <p style="text-align:center;color:#2bb8d6;font-weight:700;letter-spacing:2px;font-size:13px;text-transform:uppercase;margin:0 0 8px;">Avantajele tale</p>
+    <h2 style="font-family:'Barlow',sans-serif;text-align:center;font-weight:800;font-size:32px;color:#0a2540;margin:0 0 40px;">De ce să ne alegi</h2>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:22px;" class="ad-stat-grid">
+      <div style="background:#ffffff;border-radius:16px;padding:32px 26px;box-shadow:0 8px 24px rgba(10,37,64,0.06);border:1px solid #eef2f6;transition:transform .2s,box-shadow .2s;" style-hover="transform:translateY(-5px);box-shadow:0 16px 34px rgba(10,37,64,0.12);">
+        <div style="width:56px;height:56px;border-radius:14px;background:#eef8fb;display:flex;align-items:center;justify-content:center;margin-bottom:18px;"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#1488b4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path></svg></div>
+        <h3 style="font-family:'Barlow',sans-serif;font-weight:700;font-size:18px;color:#0a2540;margin:0 0 10px;">Siguranță prioritară</h3>
+        <p style="font-size:14px;line-height:1.6;color:#5b6e80;margin:0;">Fiecare lucrare respectă cele mai stricte norme de siguranță pentru gaze.</p>
+      </div>
+      <div style="background:#ffffff;border-radius:16px;padding:32px 26px;box-shadow:0 8px 24px rgba(10,37,64,0.06);border:1px solid #eef2f6;transition:transform .2s,box-shadow .2s;" style-hover="transform:translateY(-5px);box-shadow:0 16px 34px rgba(10,37,64,0.12);">
+        <div style="width:56px;height:56px;border-radius:14px;background:#eef8fb;display:flex;align-items:center;justify-content:center;margin-bottom:18px;"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#1488b4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"></circle><path d="M6 21v-1a6 6 0 0 1 12 0v1"></path></svg></div>
+        <h3 style="font-family:'Barlow',sans-serif;font-weight:700;font-size:18px;color:#0a2540;margin:0 0 10px;">Profesionalism</h3>
+        <p style="font-size:14px;line-height:1.6;color:#5b6e80;margin:0;">Specialiști autorizați, cu experiență în instalații rezidențiale și industriale.</p>
+      </div>
+      <div style="background:#ffffff;border-radius:16px;padding:32px 26px;box-shadow:0 8px 24px rgba(10,37,64,0.06);border:1px solid #eef2f6;transition:transform .2s,box-shadow .2s;" style-hover="transform:translateY(-5px);box-shadow:0 16px 34px rgba(10,37,64,0.12);">
+        <div style="width:56px;height:56px;border-radius:14px;background:#eef8fb;display:flex;align-items:center;justify-content:center;margin-bottom:18px;"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#1488b4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg></div>
+        <h3 style="font-family:'Barlow',sans-serif;font-weight:700;font-size:18px;color:#0a2540;margin:0 0 10px;">Promptitudine</h3>
+        <p style="font-size:14px;line-height:1.6;color:#5b6e80;margin:0;">Răspundem rapid solicitărilor și respectăm termenele stabilite.</p>
+      </div>
+      <div style="background:#ffffff;border-radius:16px;padding:32px 26px;box-shadow:0 8px 24px rgba(10,37,64,0.06);border:1px solid #eef2f6;transition:transform .2s,box-shadow .2s;" style-hover="transform:translateY(-5px);box-shadow:0 16px 34px rgba(10,37,64,0.12);">
+        <div style="width:56px;height:56px;border-radius:14px;background:#eef8fb;display:flex;align-items:center;justify-content:center;margin-bottom:18px;"><svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="#1488b4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path><circle cx="12" cy="12" r="3"></circle></svg></div>
+        <h3 style="font-family:'Barlow',sans-serif;font-weight:700;font-size:18px;color:#0a2540;margin:0 0 10px;">Transparență</h3>
+        <p style="font-size:14px;line-height:1.6;color:#5b6e80;margin:0;">Oferte clare, fără costuri ascunse și comunicare deschisă.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1240px;margin:0 auto;padding:46px 28px 30px;">
+    <p style="text-align:center;color:#2bb8d6;font-weight:700;letter-spacing:2px;font-size:13px;text-transform:uppercase;margin:0 0 8px;">Procesul nostru</p>
+    <h2 style="font-family:'Barlow',sans-serif;text-align:center;font-weight:800;font-size:32px;color:#0a2540;margin:0 0 44px;">Cum lucrăm</h2>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:26px;" class="ad-svc-grid">
+      <div style="background:#ffffff;border-radius:16px;padding:34px 30px;box-shadow:0 8px 24px rgba(10,37,64,0.06);border:1px solid #eef2f6;position:relative;">
+        <span style="position:absolute;top:24px;right:26px;font-family:'Barlow',sans-serif;font-weight:900;font-size:40px;color:#eaf1f7;line-height:1;">01</span>
+        <div style="width:54px;height:54px;border-radius:14px;background:#0a2540;display:flex;align-items:center;justify-content:center;margin-bottom:20px;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2bb8d6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg></div>
+        <h3 style="font-family:'Barlow',sans-serif;font-weight:700;font-size:19px;color:#0a2540;margin:0 0 10px;">Analiză &amp; consultanță</h3>
+        <p style="font-size:14.5px;line-height:1.65;color:#5b6e80;margin:0;">Evaluăm nevoile tale și instalația existentă, oferind recomandări tehnice.</p>
+      </div>
+      <div style="background:#ffffff;border-radius:16px;padding:34px 30px;box-shadow:0 8px 24px rgba(10,37,64,0.06);border:1px solid #eef2f6;position:relative;">
+        <span style="position:absolute;top:24px;right:26px;font-family:'Barlow',sans-serif;font-weight:900;font-size:40px;color:#eaf1f7;line-height:1;">02</span>
+        <div style="width:54px;height:54px;border-radius:14px;background:#0a2540;display:flex;align-items:center;justify-content:center;margin-bottom:20px;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2bb8d6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg></div>
+        <h3 style="font-family:'Barlow',sans-serif;font-weight:700;font-size:19px;color:#0a2540;margin:0 0 10px;">Proiectare &amp; execuție</h3>
+        <p style="font-size:14.5px;line-height:1.65;color:#5b6e80;margin:0;">Întocmim proiectul și executăm lucrările conform normelor tehnice în vigoare.</p>
+      </div>
+      <div style="background:#ffffff;border-radius:16px;padding:34px 30px;box-shadow:0 8px 24px rgba(10,37,64,0.06);border:1px solid #eef2f6;position:relative;">
+        <span style="position:absolute;top:24px;right:26px;font-family:'Barlow',sans-serif;font-weight:900;font-size:40px;color:#eaf1f7;line-height:1;">03</span>
+        <div style="width:54px;height:54px;border-radius:14px;background:#0a2540;display:flex;align-items:center;justify-content:center;margin-bottom:20px;"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#2bb8d6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 11 3 3L22 4"></path><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg></div>
+        <h3 style="font-family:'Barlow',sans-serif;font-weight:700;font-size:19px;color:#0a2540;margin:0 0 10px;">Verificare &amp; predare</h3>
+        <p style="font-size:14.5px;line-height:1.65;color:#5b6e80;margin:0;">Testăm instalația, întocmim documentația și o predăm în deplină siguranță.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1240px;margin:0 auto;padding:46px 28px 70px;">
+    <div style="background:linear-gradient(120deg,#0a2540,#11486c);border-radius:18px;padding:50px 48px;display:flex;align-items:center;justify-content:space-between;gap:36px;flex-wrap:wrap;box-shadow:0 16px 40px rgba(10,37,64,0.18);">
+      <div style="display:flex;align-items:center;gap:24px;">
+        <svg width="52" height="62" viewBox="0 0 32 40" fill="none" style="flex-shrink:0;"><path d="M16 2 C16 2 4 14 4 25 a12 12 0 0 0 24 0 C28 14 16 2 16 2 Z" fill="#2bb8d6"></path><path d="M16 15 C16 15 11 21 11 26.5 a5 5 0 0 0 10 0 C21 21.5 16 15 16 15 Z" fill="#f5a623"></path></svg>
+        <h2 style="font-family:'Barlow',sans-serif;font-weight:800;font-size:27px;color:#ffffff;margin:0;line-height:1.25;max-width:520px;">Ai nevoie de o instalație de gaze sigură și conformă cu legea?</h2>
+      </div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;">
+        <a href="Contact.dc.html" style="display:inline-flex;align-items:center;gap:10px;background:#2bb8d6;color:#062436;font-weight:700;font-size:15.5px;padding:15px 28px;border-radius:9px;text-decoration:none;transition:transform .18s;" style-hover="transform:translateY(-2px);">Solicită ofertă</a>
+        <a href="Contact.dc.html" style="display:inline-flex;align-items:center;gap:10px;background:transparent;color:#ffffff;font-weight:700;font-size:15.5px;padding:15px 28px;border-radius:9px;text-decoration:none;border:1.5px solid rgba(255,255,255,0.4);transition:background .18s;" style-hover="background:rgba(255,255,255,0.08);">Programează o consultație</a>
+      </div>
+    </div>
+  </section>
+
+  <dc-import name="Footer" active="none" hint-size="100%,340px"></dc-import>
+</div>
+<style>
+@media (max-width: 960px){
+  .ad-hero-grid{grid-template-columns:1fr !important;}
+  .ad-svc-grid{grid-template-columns:1fr !important;}
+  .ad-two-col{grid-template-columns:1fr !important;}
+  .ad-stat-grid{grid-template-columns:1fr 1fr !important;}
+}
+@media (max-width: 560px){
+  .ad-stat-grid{grid-template-columns:1fr !important;}
+}
+</style>
+</x-dc>
+</body>
+</html>
